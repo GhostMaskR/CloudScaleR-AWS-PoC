@@ -112,11 +112,6 @@ Storage, IAM, monitoring and auditing services support the infrastructure.
 
 <div align="center">
 
-**Figure: CloudScaleR AWS Infrastructure Architecture**
-
-</div>
-
-> Upload the actual architecture image to `architecture/architecture-diagram.png`. The diagram must reflect deployed resources, not planned services.
 
 ## Network Architecture
 
