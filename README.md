@@ -112,8 +112,6 @@ Storage, IAM, monitoring and auditing services support the infrastructure.
 
 <div align="center">
 
-<img src="architecture/architecture-diagram.png" width="100%" alt="CloudScaleR AWS Architecture"/>
-
 **Figure: CloudScaleR AWS Infrastructure Architecture**
 
 </div>
