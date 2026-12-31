@@ -485,51 +485,7 @@ Actual evidence should be used for every test result. Do not claim an alarm was 
 
 ---
 
-# 11 — SCREENSHOT GALLERY
-
-The project report includes detailed implementation evidence.
-
-<div align="center">
-
-### NETWORKING
-
-<img src="screenshots/vpc/vpc-overview.png" width="85%" alt="VPC screenshot"/>
-
-### LINUX EC2
-
-<img src="screenshots/ec2-linux/linux-instance-summary.png" width="85%" alt="Linux EC2 screenshot"/>
-
-### WINDOWS EC2
-
-<img src="screenshots/ec2-windows/windows-instance-summary.png" width="85%" alt="Windows EC2 screenshot"/>
-
-### STORAGE
-
-<img src="screenshots/s3/s3-bucket.png" width="85%" alt="S3 screenshot"/>
-
-### MONITORING
-
-<img src="screenshots/cloudwatch/cloudwatch-alarms.png" width="85%" alt="CloudWatch screenshot"/>
-
-</div>
-
-> Add your real screenshots using these filenames or change the paths to match your uploaded files. Do not leave broken image paths in the published README.
-
-## Complete Project Report
-
-<div align="center">
-
-<a href="CloudScaleR_Report.pdf">
-
-<img src="https://img.shields.io/badge/OPEN-COMPLETE_AWS_PROJECT_REPORT-00E5FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-
-</a>
-
-</div>
-
----
-
-# 12 — PROJECT LIMITATIONS
+# 11 — PROJECT LIMITATIONS
 
 CloudScaleR is an infrastructure Proof of Concept, not a production-ready deployment.
 
@@ -546,7 +502,7 @@ The following components are not implemented:
 
 ---
 
-# 13 — FUTURE ROADMAP
+# 12 — FUTURE ROADMAP
 
 ## Phase 02 — Advanced AWS Infrastructure
 
@@ -569,7 +525,7 @@ The following components are not implemented:
 
 ---
 
-# 14 — TECHNOLOGY STACK
+# 13 — TECHNOLOGY STACK
 
 <div align="center">
 
@@ -587,7 +543,7 @@ The following components are not implemented:
 
 ---
 
-# 15 — LEARNING OUTCOMES
+# 14 — LEARNING OUTCOMES
 
 The project provided practical experience in:
 
@@ -608,33 +564,7 @@ The project provided practical experience in:
 
 ---
 
-# 16 — REPOSITORY STRUCTURE
-
-```text
-CloudScaleR-AWS-PoC/
-│
-├── README.md
-├── CloudScaleR_Report.pdf
-├── LICENSE
-│
-├── architecture/
-│   └── architecture-diagram.png
-│
-└── screenshots/
-    ├── vpc/
-    ├── security-groups/
-    ├── ec2-linux/
-    ├── ec2-windows/
-    ├── s3/
-    ├── ebs/
-    ├── iam/
-    ├── cloudwatch/
-    └── cloudtrail/
-```
-
----
-
-# 17 — AUTHOR
+# 15 — AUTHOR
 
 <div align="center">
 
