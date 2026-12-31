@@ -1,16 +1,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,25:002B36,65:006477,100:00E5FF&height=270&section=header&text=CloudScaleR&fontSize=75&fontColor=FFFFFF&fontAlignY=37&animation=fadeIn&desc=SECURE%20CLOUD%20INFRASTRUCTURE&descAlignY=58&descSize=19"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,20:002B36,55:006477,100:00E5FF&height=280&section=header&text=CloudScaleR&fontSize=76&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=SECURE%20CLOUD%20INFRASTRUCTURE&descAlignY=57&descSize=20"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=WELCOME+TO+CLOUDSCALER;BUILDING+ON+AMAZON+WEB+SERVICES;NETWORKING+%7C+COMPUTE+%7C+STORAGE;SECURITY+%7C+MONITORING+%7C+LOGGING;LEARN+%E2%80%A2+BUILD+%E2%80%A2+DEPLOY+%E2%80%A2+SECURE"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=900&height=75&lines=WELCOME+TO+CLOUDSCALER;AWS+INFRASTRUCTURE+PROOF+OF+CONCEPT;NETWORKING+%7C+COMPUTE+%7C+STORAGE;SECURITY+%7C+MONITORING+%7C+AUDITING;LEARN+%E2%80%A2+BUILD+%E2%80%A2+DEPLOY+%E2%80%A2+SECURE"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/AWS-CLOUD_INFRASTRUCTURE-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/PROJECT-PROOF_OF_CONCEPT-00E5FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLOUD-AMAZON_WEB_SERVICES-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/PROJECT-INFRASTRUCTURE_POC-00E5FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/REGION-EU--NORTH--1-202027?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/YEAR-2026-00E5FF?style=for-the-badge"/>
 
@@ -18,123 +18,114 @@
 
 **THINK BEYOND. BUILD BEYOND.**
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,50:00E5FF,100:09090B&height=3&section=header" width="100%"/>
 
-### ◈ CLOUDSCALER — PROJECT INTRODUCTION ◈
-
 </div>
 
-# 01. Project Overview
+# 01 — PROJECT OVERVIEW
 
-**CloudScaleR – Secure & Auto-Scalable Cloud Platform on AWS**
+## CloudScaleR – Secure & Auto-Scalable Cloud Platform on AWS
 
 CloudScaleR is an independent AWS Infrastructure Proof of Concept (PoC) developed to demonstrate practical cloud infrastructure deployment and management using Amazon Web Services.
 
-The project focuses on building a cloud environment using AWS networking, compute, storage, identity management, security controls, monitoring and audit logging.
+The project focuses on implementing core AWS infrastructure components, including networking, compute resources, storage, identity management, security controls, monitoring and audit logging.
 
-The infrastructure includes two EC2 instances:
+The environment includes two EC2 instances:
 
-- Ubuntu Linux EC2 instance running NGINX.
-- Windows Server EC2 instance running IIS.
+- Ubuntu Linux EC2 instance hosting a website through NGINX.
+- Windows Server EC2 instance hosting a website through IIS.
 
-Both servers were configured to demonstrate website hosting and remote server administration.
+Additional AWS services are used to demonstrate cloud storage, access management, monitoring, notifications and activity logging.
 
-The project also includes Amazon S3, Amazon EBS, AWS IAM, Amazon CloudWatch, Amazon SNS and AWS CloudTrail.
+### Project Vision
+
+Build a practical understanding of how cloud infrastructure components work together to create a secure and manageable AWS environment.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:003B49,50:00E5FF,100:003B49&height=2&section=header" width="85%"/>
-
-**LEARN • BUILD • DEPLOY • SECURE**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=DESIGN+THE+NETWORK;DEPLOY+THE+SERVERS;CONFIGURE+THE+SECURITY;MONITOR+THE+INFRASTRUCTURE;DOCUMENT+THE+RESULTS"/>
 
 </div>
 
 ## Project Objectives
 
-- Design a custom AWS VPC.
-- Configure public subnet networking.
-- Establish internet connectivity using an Internet Gateway.
+- Create a custom AWS VPC.
+- Configure a public subnet and internet connectivity.
 - Deploy Ubuntu and Windows EC2 instances.
 - Configure NGINX and IIS web servers.
 - Host websites on cloud infrastructure.
-- Implement Amazon S3 object storage.
-- Configure Amazon EBS block storage.
-- Create EBS snapshots.
-- Implement IAM users, groups and roles.
-- Configure Multi-Factor Authentication.
-- Control network traffic using Security Groups.
-- Monitor EC2 resources using CloudWatch.
-- Configure email notifications using SNS.
-- Record AWS management events using CloudTrail.
+- Implement S3 object storage.
+- Configure EBS block storage and snapshots.
+- Configure IAM users, groups, roles and MFA.
+- Implement Security Group access controls.
+- Configure CloudWatch alarms.
+- Configure SNS email notifications.
+- Enable CloudTrail management event logging.
+- Document infrastructure configuration and test evidence.
 
 ---
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=PROJECT+IDENTITY;KNOW+THE+INFRASTRUCTURE;UNDERSTAND+THE+ARCHITECTURE"/>
-
-</div>
-
-# 02. Project Information
+# 02 — PROJECT DETAILS
 
 | Property | Details |
 |---|---|
-| Project Name | CloudScaleR |
+| Project | CloudScaleR |
 | Full Name | Secure & Auto-Scalable Cloud Platform on AWS |
-| Project Category | Cloud Computing |
-| Project Type | Independent Self-Learning PoC |
-| Cloud Provider | Amazon Web Services |
-| AWS Region | Europe (Stockholm) |
+| Category | Cloud Computing |
+| Type | Independent Self-Learning PoC |
+| Provider | Amazon Web Services |
+| Region | Europe (Stockholm) |
 | Region Code | eu-north-1 |
-| Linux Operating System | Ubuntu Server |
-| Windows Operating System | Windows Server 2025 |
-| Linux Web Server | NGINX |
-| Windows Web Server | IIS |
+| Linux OS | Ubuntu Server |
+| Windows OS | Windows Server 2025 |
+| Web Server | NGINX and IIS |
 | Author | GhostMaskR |
 | Year | 2026 |
 
+## Project Scope
+
+The project demonstrates:
+
+1. Cloud network creation.
+2. Server deployment.
+3. Website hosting.
+4. Storage configuration.
+5. Identity and access management.
+6. Network security.
+7. Monitoring and alert configuration.
+8. Audit logging.
+9. Technical documentation.
+
 ---
 
-<div align="center">
+# 03 — AWS ARCHITECTURE
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,50:00E5FF,100:09090B&height=3&section=header" width="100%"/>
+## Infrastructure Architecture
 
-### ◈ CLOUD ARCHITECTURE ◈
+CloudScaleR uses a custom VPC and a public subnet to host its Linux and Windows EC2 instances.
 
-</div>
+An Internet Gateway provides internet connectivity through the public route table. Security Groups control permitted network traffic.
 
-# 03. AWS Infrastructure Architecture
-
-## Architecture Overview
-
-CloudScaleR uses a custom AWS Virtual Private Cloud with a public subnet.
-
-The Internet Gateway provides internet connectivity through a public route table. Linux and Windows EC2 instances operate within the public subnet.
-
-Security Groups control the permitted network traffic. Storage, identity, monitoring and logging services support the infrastructure.
+Storage, IAM, monitoring and auditing services support the infrastructure.
 
 <div align="center">
 
-<img src="architecture/architecture-diagram.png" width="100%" alt="CloudScaleR AWS Architecture Diagram"/>
+<img src="architecture/architecture-diagram.png" width="100%" alt="CloudScaleR AWS Architecture"/>
 
-**CloudScaleR — AWS Infrastructure Architecture**
+**Figure: CloudScaleR AWS Infrastructure Architecture**
 
 </div>
 
-> Add your actual architecture diagram to `architecture/architecture-diagram.png`.
+> Upload the actual architecture image to `architecture/architecture-diagram.png`. The diagram must reflect deployed resources, not planned services.
 
 ## Network Architecture
 
 | Component | Configuration |
 |---|---|
 | VPC | CloudScaleR-VPC |
-| CIDR | 10.0.0.0/16 |
+| VPC CIDR | 10.0.0.0/16 |
 | Public Subnet | CloudScaleR-Public-Subnet |
 | Subnet CIDR | 10.0.1.0/24 |
 | Availability Zone | eu-north-1c |
@@ -145,159 +136,249 @@ Security Groups control the permitted network traffic. Storage, identity, monito
 ## Network Flow
 
 ```text
-                   INTERNET
-                      |
-                      |
-              INTERNET GATEWAY
-                      |
-                      |
-              PUBLIC ROUTE TABLE
-                      |
-                      |
-               CLOUDSCALER VPC
-                  10.0.0.0/16
-                      |
-                      |
-              PUBLIC SUBNET
-                10.0.1.0/24
-                  /      \
-                 /        \
-                /          \
-          LINUX EC2      WINDOWS EC2
-           NGINX             IIS
+                      INTERNET
+                         |
+                         |
+                  INTERNET GATEWAY
+                         |
+                         |
+                  PUBLIC ROUTE TABLE
+                         |
+                         |
+                   CLOUDSCALER VPC
+                    10.0.0.0/16
+                         |
+                         |
+                    PUBLIC SUBNET
+                     10.0.1.0/24
+                      /       \
+                     /         \
+                    /           \
+              LINUX EC2      WINDOWS EC2
+               NGINX             IIS
+                 |                |
+                 |                |
+             WEBSITE           WEBSITE
 ```
+
+## AWS Infrastructure Components
+
+| Layer | Components |
+|---|---|
+| Networking | VPC, Subnet, Internet Gateway, Route Table |
+| Compute | Linux EC2, Windows EC2 |
+| Web Hosting | NGINX, IIS |
+| Storage | S3, EBS, Snapshots |
+| Identity | IAM User, Group, Role, MFA |
+| Network Security | Security Groups |
+| Monitoring | CloudWatch |
+| Notifications | SNS |
+| Auditing | CloudTrail |
 
 ---
 
-# 04. AWS Services
+# 04 — NETWORKING IMPLEMENTATION
 
 ## 4.1 Amazon VPC
 
-**Purpose:** Provides an isolated virtual network for AWS resources.
+**Purpose:** Create an isolated virtual network for AWS resources.
 
-Implemented components:
+Implemented configuration:
 
-- Custom VPC.
-- Public subnet.
-- Internet Gateway.
-- Public route table.
-- Default internet route.
-- Subnet association.
+- Custom VPC created.
+- VPC CIDR configured.
+- Public subnet created.
+- Internet Gateway created and attached.
+- Public route table configured.
+- Default route added.
+- Subnet association configured.
 
-## 4.2 Amazon EC2
+## 4.2 Internet Gateway
 
-**Purpose:** Provides virtual compute resources.
+The Internet Gateway provides internet connectivity for eligible resources in the public subnet through the associated route table.
 
-### Linux EC2 Instance
+## 4.3 Route Table
+
+| Route Destination | Target |
+|---|---|
+| 10.0.0.0/16 | Local |
+| 0.0.0.0/0 | CloudScaleR-IGW |
+
+## 4.4 Public Subnet
+
+The public subnet contains the Linux and Windows EC2 instances.
+
+Subnet configuration:
+
+- CIDR: 10.0.1.0/24
+- Availability Zone: eu-north-1c
+- Public IPv4 auto-assignment configured.
+
+---
+
+# 05 — COMPUTE IMPLEMENTATION
+
+## 5.1 Linux EC2 Instance
+
+**Instance Name:** CloudScaleR-Web-linux
 
 | Configuration | Value |
 |---|---|
-| Name | CloudScaleR-Web-linux |
 | Instance ID | i-02baf92f22808cce1 |
-| OS | Ubuntu Server |
+| Operating System | Ubuntu Server |
 | Instance Type | t3.micro |
 | Private IP | 10.0.1.113 |
 | Web Server | NGINX |
 | Website Port | 8080 |
 
-### Windows EC2 Instance
+### Implementation
 
-| Configuration | Value |
-|---|---|
-| Name | CloudScaleR-Web-windows |
-| Instance ID | i-0369b1d64f0105b53 |
-| OS | Windows Server 2025 |
-| Instance Type | t3.micro |
-| Private IP | 10.0.1.24 |
-| Web Server | IIS |
-| Remote Access | RDP |
+1. Launched Ubuntu Server EC2.
+2. Configured key pair.
+3. Connected through SSH.
+4. Installed NGINX.
+5. Enabled the NGINX service.
+6. Started the service.
+7. Uploaded website archive.
+8. Configured website document directory.
+9. Configured NGINX on port 8080.
+10. Tested local HTTP response.
+11. Tested browser access using public IP.
 
-## 4.3 NGINX Web Hosting
-
-The Ubuntu Linux instance was configured with NGINX.
-
-Implementation steps:
-
-1. Connected to the Ubuntu instance through SSH.
-2. Installed the NGINX web server.
-3. Enabled the NGINX service.
-4. Started the NGINX service.
-5. Configured the website directory.
-6. Configured the NGINX website on port 8080.
-7. Tested the local HTTP response.
-8. Tested website access through the public IP.
-
-### NGINX Service Verification
+### NGINX Commands
 
 ```bash
+sudo apt update
+sudo apt install nginx -y
+sudo systemctl enable nginx
+sudo systemctl start nginx
 sudo systemctl status nginx
 ```
 
-### HTTP Response Verification
+### HTTP Validation
 
 ```bash
 curl -I http://localhost:8080
 ```
 
-Recorded local response: `HTTP/1.1 200 OK`.
+Recorded local response:
 
-## 4.4 Windows IIS Web Hosting
+```text
+HTTP/1.1 200 OK
+```
 
-The Windows Server EC2 instance was configured with Internet Information Services.
+## 5.2 Windows EC2 Instance
 
-Implementation steps:
+**Instance Name:** CloudScaleR-Web-windows
 
-1. Connected to Windows Server using RDP.
-2. Opened Server Manager.
-3. Accessed IIS Manager.
-4. Configured the website.
-5. Started the website.
-6. Tested website access through the public IP.
+| Configuration | Value |
+|---|---|
+| Instance ID | i-0369b1d64f0105b53 |
+| Operating System | Windows Server 2025 |
+| Instance Type | t3.micro |
+| Private IP | 10.0.1.24 |
+| Web Server | IIS |
+| Remote Access | RDP |
 
-## 4.5 Amazon S3
+### Implementation
+
+1. Launched Windows Server EC2.
+2. Configured the Windows key pair.
+3. Connected through Remote Desktop Protocol.
+4. Opened Server Manager.
+5. Configured Internet Information Services.
+6. Created and started the website.
+7. Tested browser access using the public IP.
+
+---
+
+# 06 — STORAGE IMPLEMENTATION
+
+## 6.1 Amazon S3
 
 **Purpose:** Object storage.
 
-| Property | Value |
+| Configuration | Value |
 |---|---|
-| Bucket | cloudscaler-storage-2026 |
+| Bucket Name | cloudscaler-storage-2026 |
 | Region | eu-north-1 |
 | Object | Blue Lock_ Rivalry and Evolution.png |
-| Size | Approximately 2.6 MB |
+| Object Size | Approximately 2.6 MB |
 | Storage Class | Standard |
 
 The S3 bucket was used to demonstrate object uploading and storage management.
 
-## 4.6 Amazon EBS
+### S3 Evidence
+
+- Bucket configuration.
+- Object properties.
+- Storage class.
+- Block Public Access configuration.
+- Unauthenticated access test.
+
+## 6.2 Amazon EBS
 
 **Purpose:** Persistent block storage for EC2 instances.
 
-| Instance | Size | Volume Type |
+| Instance | Size | Type |
 |---|---:|---|
-| Linux | 8 GiB | gp3 |
-| Windows | 30 GiB | gp3 |
+| Linux EC2 | 8 GiB | gp3 |
+| Windows EC2 | 30 GiB | gp3 |
 
-EBS snapshots were created for backup demonstration.
+EBS snapshots were created to demonstrate volume backup functionality.
 
-## 4.7 AWS IAM
+### EBS Implementation
 
-**Purpose:** Identity and access management.
+- Linux EBS volume.
+- Windows EBS volume.
+- Volume attachment.
+- Snapshot creation.
+- Snapshot completion verification.
 
-Implemented components:
+---
 
-- IAM user: `CloudScaleR-Admin`
-- IAM group: `CloudScaleR-Admins`
-- Group policy: `AdministratorAccess`
-- MFA configuration.
-- EC2 role: `CloudScaleR-EC2-Role`
-- AmazonS3ReadOnlyAccess.
-- CloudWatchAgentServerPolicy.
+# 07 — IDENTITY AND ACCESS MANAGEMENT
 
-The AdministratorAccess policy grants broad administrative permissions. Least-privilege policies should be used for production environments.
+## 7.1 IAM User
 
-## 4.8 Security Groups
+| Property | Value |
+|---|---|
+| User | CloudScaleR-Admin |
+| Group | CloudScaleR-Admins |
+| MFA | Configured |
 
-### Linux Security Group
+## 7.2 IAM Group
+
+Group:
+
+`CloudScaleR-Admins`
+
+Attached policy:
+
+`AdministratorAccess`
+
+## 7.3 IAM Role
+
+Role:
+
+`CloudScaleR-EC2-Role`
+
+Attached policies:
+
+- AmazonS3ReadOnlyAccess
+- CloudWatchAgentServerPolicy
+
+The administrative group has broad permissions. Production systems should use least-privilege policies.
+
+## 7.4 Multi-Factor Authentication
+
+MFA was configured for the administrative IAM user to provide an additional authentication layer.
+
+---
+
+# 08 — NETWORK SECURITY
+
+## Linux Security Group
 
 `CloudScaleR-Web-SG`
 
@@ -306,7 +387,7 @@ The AdministratorAccess policy grants broad administrative permissions. Least-pr
 | SSH | 22 | My IP |
 | HTTP | 80 | 0.0.0.0/0 |
 
-### Windows Security Group
+## Windows Security Group
 
 `CloudScaleR-Windows-SG`
 
@@ -315,161 +396,144 @@ The AdministratorAccess policy grants broad administrative permissions. Least-pr
 | RDP | 3389 | My IP |
 | HTTP | 80 | 0.0.0.0/0 |
 
-The Linux website uses port 8080. Verify the corresponding inbound Security Group rule before claiming public access is fully configured.
+The Linux website was configured on port 8080. Verify that port's actual Security Group rule before claiming public connectivity.
 
-## 4.9 Amazon CloudWatch
+## Security Considerations
 
-**Purpose:** Infrastructure monitoring.
+- Restrict SSH access.
+- Restrict RDP access.
+- Review public HTTP access.
+- Review S3 public access configuration.
+- Protect IAM credentials.
+- Enable MFA.
+- Avoid exposing private keys.
+
+---
+
+# 09 — MONITORING AND LOGGING
+
+## 9.1 Amazon CloudWatch
 
 Configured alarms:
 
-- Linux CPU utilization alarm.
-- Windows CPU utilization alarm.
-- Linux instance status check alarm.
-- Windows instance status check alarm.
+- Linux CPU alarm.
+- Linux instance status alarm.
+- Windows CPU alarm.
+- Windows instance status alarm.
 
-CPU alarm configuration:
+### CPU Alarm Configuration
 
-| Parameter | Value |
+| Property | Configuration |
 |---|---|
 | Metric | CPUUtilization |
 | Statistic | Average |
 | Threshold | Greater than 80% |
 | Evaluation Period | 5 minutes |
 
-## 4.10 Amazon SNS
+### Instance Status Monitoring
 
-**Purpose:** Email notification delivery.
+The instance-level status check metric was used to configure EC2 status alarms.
+
+## 9.2 Amazon SNS
 
 SNS topic:
 
 `CloudScaleR-Alerts`
 
-The email subscription was confirmed for monitoring notifications.
+The email subscription was confirmed to receive notifications associated with configured alarms.
 
-## 4.11 AWS CloudTrail
+## 9.3 AWS CloudTrail
 
-**Purpose:** Management activity logging.
+Trail:
 
-| Configuration | Value |
-|---|---|
-| Trail | CloudScaleR-Trail |
-| Management Events | Read and Write |
-| Logging | Enabled |
+`CloudScaleR-Trail`
 
-CloudTrail Event History was used to review recorded management events.
+Configuration:
 
----
+- Management Read events.
+- Management Write events.
+- Logging enabled.
+- Event History reviewed.
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:003B49,50:00E5FF,100:003B49&height=3&section=header" width="90%"/>
-
-### ◈ SECURITY AND MONITORING ◈
-
-</div>
-
-# 05. Security Implementation
-
-Security controls were configured across identity management, networking, storage and monitoring.
-
-## Identity Security
-
-- IAM administrative user created.
-- IAM group configured.
-- MFA configured.
-- EC2 IAM role created.
-- Managed policies attached.
-
-## Network Security
-
-- SSH access restricted to the permitted IP.
-- RDP access restricted to the permitted IP.
-- HTTP access configured through Security Groups.
-- Inbound and outbound rules reviewed.
-
-## Storage Security
-
-- S3 bucket configured.
-- Public access configuration reviewed.
-- EBS volumes attached.
-- EBS snapshots created.
-
-## Monitoring and Auditing
-
-- CloudWatch alarms configured.
-- SNS email subscription confirmed.
-- CloudTrail logging enabled.
+A PutMetricAlarm management event was observed in Event History.
 
 ---
 
-# 06. Testing and Validation
+# 10 — TESTING AND VALIDATION
 
-| Test Area | Recorded Evidence |
+| Test | Recorded Evidence |
 |---|---|
-| VPC | Custom VPC and subnet configured |
+| VPC | Custom network configured |
 | Linux EC2 | Instance deployed |
-| Windows EC2 | 3/3 status checks passed |
-| SSH | Remote Ubuntu login |
-| RDP | Remote Windows connection |
+| Windows EC2 | 3/3 checks passed |
+| SSH | Remote login |
+| RDP | Remote desktop |
 | NGINX | Active and running |
-| Linux HTTP | HTTP 200 OK response |
-| Linux Website | Browser access tested |
-| Windows Website | Browser access tested |
+| curl | HTTP 200 OK |
+| Linux Website | Browser test |
+| Windows Website | Browser test |
 | S3 | Object uploaded |
 | EBS | Volumes configured |
 | Snapshots | Completion confirmed |
-| IAM | User, group and role configured |
+| IAM | User, group and role |
 | MFA | Configured |
 | CloudWatch | Alarms configured |
 | SNS | Subscription confirmed |
-| CloudTrail | Management logging enabled |
+| CloudTrail | Logging enabled |
+
+Actual evidence should be used for every test result. Do not claim an alarm was triggered unless that event was tested.
 
 ---
 
+# 11 — SCREENSHOT GALLERY
+
+The project report includes detailed implementation evidence.
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=DOCUMENTATION+AND+EVIDENCE;REAL+IMPLEMENTATION;REAL+CONFIGURATION;REAL+PROJECT+LEARNING"/>
+### NETWORKING
+
+<img src="screenshots/vpc/vpc-overview.png" width="85%" alt="VPC screenshot"/>
+
+### LINUX EC2
+
+<img src="screenshots/ec2-linux/linux-instance-summary.png" width="85%" alt="Linux EC2 screenshot"/>
+
+### WINDOWS EC2
+
+<img src="screenshots/ec2-windows/windows-instance-summary.png" width="85%" alt="Windows EC2 screenshot"/>
+
+### STORAGE
+
+<img src="screenshots/s3/s3-bucket.png" width="85%" alt="S3 screenshot"/>
+
+### MONITORING
+
+<img src="screenshots/cloudwatch/cloudwatch-alarms.png" width="85%" alt="CloudWatch screenshot"/>
 
 </div>
 
-# 07. Project Documentation and Evidence
+> Add your real screenshots using these filenames or change the paths to match your uploaded files. Do not leave broken image paths in the published README.
 
-The complete PDF report contains the project implementation, AWS configurations, screenshots and supporting documentation.
+## Complete Project Report
 
 <div align="center">
 
 <a href="CloudScaleR_Report.pdf">
 
-<img src="https://img.shields.io/badge/VIEW-CLOUDSCALER_PROJECT_REPORT-00E5FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN-COMPLETE_AWS_PROJECT_REPORT-00E5FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 
 </a>
 
-<br/><br/>
-
-**Evidence Categories**
-
 </div>
-
-| Category | Evidence |
-|---|---|
-| Networking | VPC, Subnet, Route Table, IGW |
-| Security | Security Group rules |
-| Linux | EC2, SSH, NGINX, website |
-| Windows | EC2, RDP, IIS, website |
-| Storage | S3 bucket and object |
-| EBS | Volumes and snapshots |
-| IAM | Users, groups, MFA and roles |
-| Monitoring | CloudWatch and SNS |
-| Auditing | CloudTrail events |
 
 ---
 
-# 08. Project Limitations
+# 12 — PROJECT LIMITATIONS
 
-This project is an infrastructure Proof of Concept, not a production-ready cloud platform.
+CloudScaleR is an infrastructure Proof of Concept, not a production-ready deployment.
 
-The following features are not part of the implemented infrastructure:
+The following components are not implemented:
 
 - Application Load Balancer.
 - Auto Scaling Group.
@@ -477,39 +541,35 @@ The following features are not part of the implemented infrastructure:
 - AWS WAF.
 - Amazon Route 53.
 - Multi-AZ architecture.
-- Automated CI/CD pipeline.
-- Terraform infrastructure provisioning.
-
-These components are reserved for future improvements.
+- CI/CD pipeline.
+- Terraform automation.
 
 ---
 
-# 09. Future Roadmap
+# 13 — FUTURE ROADMAP
 
-## Phase 02 — Advanced Cloud Infrastructure
+## Phase 02 — Advanced AWS Infrastructure
 
-| Feature | Objective |
+| Planned Feature | Purpose |
 |---|---|
-| Application Load Balancer | Distribute application traffic |
-| Auto Scaling Group | Automatically adjust EC2 capacity |
-| Amazon RDS | Managed relational database |
+| Application Load Balancer | Traffic distribution |
+| Auto Scaling Group | Automatic capacity adjustment |
+| Amazon RDS | Managed database |
 | AWS WAF | Web application protection |
 | Route 53 | DNS management |
-| Multi-AZ | Improve availability |
+| Multi-AZ | Availability improvement |
 | Terraform | Infrastructure as Code |
-| CI/CD | Automated deployment |
+| CI/CD | Deployment automation |
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,50:00E5FF,100:09090B&height=3&section=header" width="100%"/>
-
-**THE JOURNEY DOES NOT END HERE.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=PHASE+01%3A+INFRASTRUCTURE+POC;PHASE+02%3A+ADVANCED+CLOUD;PHASE+03%3A+AUTOMATION;PHASE+04%3A+SECURITY+ENHANCEMENT"/>
 
 </div>
 
 ---
 
-# 10. Technology Ecosystem
+# 14 — TECHNOLOGY STACK
 
 <div align="center">
 
@@ -518,8 +578,8 @@ These components are reserved for future improvements.
 <br/><br/>
 
 <img src="https://img.shields.io/badge/CLOUD-AWS-FF9900?style=for-the-badge&logo=amazonaws"/>
-<img src="https://img.shields.io/badge/OPERATING_SYSTEM-LINUX-00E5FF?style=for-the-badge&logo=linux"/>
-<img src="https://img.shields.io/badge/OPERATING_SYSTEM-WINDOWS-0078D4?style=for-the-badge&logo=windows"/>
+<img src="https://img.shields.io/badge/SERVER-LINUX-00E5FF?style=for-the-badge&logo=linux"/>
+<img src="https://img.shields.io/badge/SERVER-WINDOWS-0078D4?style=for-the-badge&logo=windows"/>
 <img src="https://img.shields.io/badge/WEB_SERVER-NGINX-009639?style=for-the-badge&logo=nginx"/>
 <img src="https://img.shields.io/badge/VERSION_CONTROL-GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
 
@@ -527,26 +587,28 @@ These components are reserved for future improvements.
 
 ---
 
-# 11. Learning Outcomes
+# 15 — LEARNING OUTCOMES
 
-Through this project, practical experience was gained in:
+The project provided practical experience in:
 
-- Cloud networking and VPC configuration.
-- EC2 deployment and administration.
-- Linux server management.
+- AWS networking fundamentals.
+- VPC and subnet configuration.
+- EC2 instance deployment.
+- Linux administration.
 - Windows Server administration.
-- NGINX and IIS website hosting.
-- Cloud storage and volume management.
-- IAM identity and permissions.
-- Network access control.
+- NGINX and IIS configuration.
+- S3 object storage.
+- EBS storage and snapshots.
+- IAM and MFA.
+- Security Group configuration.
 - CloudWatch monitoring.
 - SNS notifications.
-- CloudTrail audit logging.
+- CloudTrail management logging.
 - Technical documentation.
 
 ---
 
-# 12. Repository Structure
+# 16 — REPOSITORY STRUCTURE
 
 ```text
 CloudScaleR-AWS-PoC/
@@ -572,7 +634,7 @@ CloudScaleR-AWS-PoC/
 
 ---
 
-# 13. About the Author
+# 17 — AUTHOR
 
 <div align="center">
 
@@ -580,13 +642,19 @@ CloudScaleR-AWS-PoC/
 
 ### GHOSTMASKR
 
-**Cloud Infrastructure | Cybersecurity | Technology**
+**Cloud Infrastructure • Cybersecurity • Technology**
 
-Independent Self-Learning Project
+Independent Self-Learning AWS Project
 
 <a href="https://github.com/GhostMaskR">
-<img src="https://img.shields.io/badge/GITHUB-GHOSTMASKR-181717?style=for-the-badge&logo=github"/>
+
+<img src="https://img.shields.io/badge/VISIT-GITHUB_PROFILE-181717?style=for-the-badge&logo=github"/>
+
 </a>
+
+<br/><br/>
+
+**THINK BEYOND. SECURE BEYOND.**
 
 </div>
 
@@ -594,14 +662,12 @@ Independent Self-Learning Project
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=THANK+YOU+FOR+VISITING;KEEP+LEARNING+%E2%80%A2+KEEP+BUILDING;THINK+BEYOND.+SECURE+BEYOND."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=THANK+YOU+FOR+VISITING;KEEP+LEARNING.+KEEP+BUILDING.;THE+CLOUD+IS+YOUR+PLAYGROUND."/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:006477,70:002B36,100:09090B&height=190&section=footer&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,30:006477,70:002B36,100:09090B&height=190&section=footer&animation=fadeIn"/>
 
-**CLOUDSCALER**
-
-**LEARN • BUILD • DEPLOY • SECURE**
+**CLOUDSCALER — LEARN • BUILD • DEPLOY • SECURE**
 
 </div>
