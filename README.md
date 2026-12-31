@@ -1,5 +1,3 @@
-
-
 # ☁️ CloudScaleR – Secure & Auto-Scalable Cloud Platform on AWS
 
 \<p align="center">
@@ -11,11 +9,11 @@
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)" />
-&#x20; \<img src="[https://img.shields.io/badge/Platform-AWS-232F3E?logo=amazonaws](https://img.shields.io/badge/Platform-AWS-232F3E?logo=amazonaws)" />
-&#x20; \<img src="[https://img.shields.io/badge/OS-Ubuntu%20%7C%20Windows-blue](https://img.shields.io/badge/OS-Ubuntu%20%7C%20Windows-blue)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed%20PoC-success](https://img.shields.io/badge/Status-Completed%20PoC-success)" />
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" />
+&#x20; \<img src="[https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)" alt="AWS Cloud"/>
+&#x20; \<img src="[https://img.shields.io/badge/Platform-AWS-232F3E?logo=amazonaws](https://img.shields.io/badge/Platform-AWS-232F3E?logo=amazonaws)" alt="AWS Platform"/>
+&#x20; \<img src="[https://img.shields.io/badge/OS-Ubuntu%20%7C%20Windows-blue](https://img.shields.io/badge/OS-Ubuntu%20%7C%20Windows-blue)" alt="Operating Systems"/>
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed%20PoC-success](https://img.shields.io/badge/Status-Completed%20PoC-success)" alt="Project Status"/>
+&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" alt="MIT License"/>
 \</p>
 
 ---
@@ -31,7 +29,7 @@ The primary objective is to gain practical experience in AWS infrastructure depl
 ## 🎯 Project Objectives
 
 - Build a custom AWS Virtual Private Cloud (VPC).
-- Configure public subnet and internet connectivity.
+- Configure a public subnet and internet connectivity.
 - Deploy Ubuntu Linux and Windows Server EC2 instances.
 - Configure NGINX and Microsoft IIS web servers.
 - Implement Amazon S3 object storage.
@@ -42,7 +40,9 @@ The primary objective is to gain practical experience in AWS infrastructure depl
 - Configure SNS email notifications.
 - Enable AWS CloudTrail activity logging.
 
-## 🏗️ Architecture
+---
+
+## 🏗️ AWS Architecture
 
 \<p align="center">
 &#x20; \<img src="images/aws-architecture.jpg" width="95%" alt="CloudScaleR AWS Architecture"/>
@@ -66,6 +66,8 @@ The primary objective is to gain practical experience in AWS infrastructure depl
 | Notifications | Amazon SNS        | Email alerts                   |
 | Auditing      | AWS CloudTrail    | API activity logging           |
 
+---
+
 ## 🌐 1. Cloud Infrastructure
 
 \<p align="center">
@@ -76,6 +78,8 @@ CloudScaleR uses AWS cloud infrastructure to deploy and manage computing, networ
 
 **AWS Region:** Europe (Stockholm) – `eu-north-1`
 
+---
+
 ## 🔌 2. Networking – Amazon VPC
 
 \<p align="center">
@@ -83,6 +87,8 @@ CloudScaleR uses AWS cloud infrastructure to deploy and manage computing, networ
 \</p>
 
 Created a custom Virtual Private Cloud with public internet connectivity.
+
+### VPC Configuration
 
 | Configuration     | Value                        |
 | ----------------- | ---------------------------- |
@@ -95,7 +101,7 @@ Created a custom Virtual Private Cloud with public internet connectivity.
 | Route Table       | CloudScaleR-Public-RT        |
 | Default Route     | 0.0.0.0/0 → Internet Gateway |
 
-**Implemented tasks:**
+### Implemented Tasks
 
 - Created a custom VPC.
 - Created a public subnet.
@@ -105,6 +111,8 @@ Created a custom Virtual Private Cloud with public internet connectivity.
 - Enabled automatic public IPv4 assignment.
 - Configured instance Security Groups.
 
+---
+
 ## 🖥️ 3. Linux EC2 – Ubuntu Server
 
 \<p align="center">
@@ -113,14 +121,16 @@ Created a custom Virtual Private Cloud with public internet connectivity.
 
 Deployed an Ubuntu Server EC2 instance and configured NGINX.
 
-**Instance details:**
+### Instance Details
 
-- Name: `CloudScaleR-Web-linux`
-- Instance type: `t3.micro`
-- Operating System: Ubuntu Server
-- Private IP: `10.0.1.113`
+| Configuration    | Value                 |
+| ---------------- | --------------------- |
+| Instance Name    | CloudScaleR-Web-linux |
+| Instance Type    | t3.micro              |
+| Operating System | Ubuntu Server         |
+| Private IP       | 10.0.1.113            |
 
-**NGINX configuration:**
+### NGINX Configuration
 
 - Installed NGINX.
 - Enabled the NGINX service.
@@ -129,11 +139,13 @@ Deployed an Ubuntu Server EC2 instance and configured NGINX.
 - Tested the local web server using curl.
 - Verified an HTTP 200 OK response.
 
-Test command:
+**Test command:**
 
 ```bash
 curl -I http://localhost:8080
 ```
+
+---
 
 ## 🪟 4. Windows EC2 – Windows Server
 
@@ -143,20 +155,24 @@ curl -I http://localhost:8080
 
 Deployed a Windows Server EC2 instance and configured Microsoft IIS.
 
-**Instance details:**
+### Instance Details
 
-- Name: `CloudScaleR-Web-windows`
-- Instance type: `t3.micro`
-- Operating System: Windows Server 2025
-- Private IP: `10.0.1.24`
+| Configuration    | Value                   |
+| ---------------- | ----------------------- |
+| Instance Name    | CloudScaleR-Web-windows |
+| Instance Type    | t3.micro                |
+| Operating System | Windows Server 2025     |
+| Private IP       | 10.0.1.24               |
 
-**Implemented tasks:**
+### Implemented Tasks
 
 - Launched Windows Server EC2.
 - Connected using Remote Desktop Protocol (RDP).
 - Installed and configured IIS.
 - Hosted a test website.
 - Verified website access through a browser.
+
+---
 
 ## 🌍 5. Web Server Configuration
 
@@ -176,19 +192,33 @@ NGINX was installed and configured on the Ubuntu EC2 instance to host a website.
 
 Microsoft IIS was configured on Windows Server to host and test a website.
 
+---
+
 ## 🪣 6. Amazon S3 – Object Storage
 
-\<p align="center">   \<img src="images/amazon-s3.jpg" width="85%" alt="Amazon S3 Storage"/> \</p>
+\<p align="center">
+&#x20; \<img src="images/amazon-s3.jpg" width="85%" alt="Amazon S3 Storage"/>
+\</p>
 
 Created an Amazon S3 bucket to understand cloud-based object storage.
 
-**Bucket details:**
+### Bucket Details
 
-- Bucket: `cloudscaler-storage-2026`
-- Region: `eu-north-1`
-- Storage Class: S3 Standard
-- Object upload and storage tested.
-- Object Ownership: Bucket Owner Enforced.
+| Configuration    | Value                    |
+| ---------------- | ------------------------ |
+| Bucket Name      | cloudscaler-storage-2026 |
+| Region           | eu-north-1               |
+| Storage Class    | S3 Standard              |
+| Object Ownership | Bucket Owner Enforced    |
+
+### Implemented Tasks
+
+- Created an S3 bucket.
+- Uploaded an object.
+- Verified object storage.
+- Reviewed bucket access settings.
+
+---
 
 ## 💾 7. Amazon EBS – Block Storage
 
@@ -198,16 +228,20 @@ Created an Amazon S3 bucket to understand cloud-based object storage.
 
 Configured Elastic Block Store volumes for EC2 instances.
 
+### EBS Volume Configuration
+
 | Instance    | Volume Type |   Size |
 | ----------- | ----------- | -----: |
 | Linux EC2   | gp3         |  8 GiB |
 | Windows EC2 | gp3         | 30 GiB |
 
-**Implemented tasks:**
+### Implemented Tasks
 
 - Reviewed EBS volume configuration.
 - Created EBS snapshots.
 - Verified snapshot completion.
+
+---
 
 ## 🔐 8. AWS IAM – Identity & Access Management
 
@@ -217,33 +251,46 @@ Configured Elastic Block Store volumes for EC2 instances.
 
 Configured IAM users, groups, policies, MFA, and an EC2 IAM role.
 
-**IAM resources:**
+### IAM Resources
 
-- IAM User: `CloudScaleR-Admin`
-- IAM Group: `CloudScaleR-Admins`
-- IAM Role: `CloudScaleR-EC2-Role`
-- MFA enabled for the IAM user.
+| Resource  | Name                 |
+| --------- | -------------------- |
+| IAM User  | CloudScaleR-Admin    |
+| IAM Group | CloudScaleR-Admins   |
+| IAM Role  | CloudScaleR-EC2-Role |
+| MFA       | Enabled for IAM user |
 
-**Policies configured:**
+### Policies Configured
 
-- AdministratorAccess – attached to the admin group.
-- AmazonS3ReadOnlyAccess – attached to the EC2 role.
-- CloudWatchAgentServerPolicy – attached to the EC2 role.
+- `AdministratorAccess` – attached to the admin group.
+- `AmazonS3ReadOnlyAccess` – attached to the EC2 role.
+- `CloudWatchAgentServerPolicy` – attached to the EC2 role.
 
-**Security note:** AdministratorAccess is broad administrative permission. A production deployment should use least-privilege policies.
+**Security Note:** AdministratorAccess provides broad administrative permissions. A production deployment should use least-privilege IAM policies.
+
+---
 
 ## 🛡️ 9. Security Groups
 
 Configured instance-level inbound traffic rules.
 
+### Linux Security Group
+
+| Security Group     | Port | Purpose |
+| ------------------ | ---: | ------- |
+| CloudScaleR-Web-SG |   22 | SSH     |
+| CloudScaleR-Web-SG |   80 | HTTP    |
+
+### Windows Security Group
+
 | Security Group         | Port | Purpose |
 | ---------------------- | ---: | ------- |
-| CloudScaleR-Web-SG     |   22 | SSH     |
-| CloudScaleR-Web-SG     |   80 | HTTP    |
 | CloudScaleR-Windows-SG | 3389 | RDP     |
 | CloudScaleR-Windows-SG |   80 | HTTP    |
 
 SSH and RDP access were restricted to the configured source IP where applicable.
+
+---
 
 ## 📊 10. Amazon CloudWatch – Monitoring
 
@@ -253,7 +300,7 @@ SSH and RDP access were restricted to the configured source IP where applicable.
 
 Configured CloudWatch alarms to monitor EC2 resources.
 
-**Implemented monitoring:**
+### Implemented Monitoring
 
 - Linux EC2 CPU utilization alarm.
 - Windows EC2 CPU utilization alarm.
@@ -263,6 +310,8 @@ Configured CloudWatch alarms to monitor EC2 resources.
 
 CloudWatch helps identify resource utilization and instance health issues.
 
+---
+
 ## 🔔 11. Amazon SNS – Notifications
 
 \<p align="center">
@@ -271,13 +320,17 @@ CloudWatch helps identify resource utilization and instance health issues.
 
 Created an SNS topic for infrastructure notifications.
 
-**SNS configuration:**
+### SNS Configuration
 
-- Topic: `CloudScaleR-Alerts`
-- Email subscription configured.
-- Email subscription confirmed.
+| Configuration       | Value              |
+| ------------------- | ------------------ |
+| Topic Name          | CloudScaleR-Alerts |
+| Subscription        | Email              |
+| Subscription Status | Confirmed          |
 
 SNS can deliver notifications when connected to supported CloudWatch alarm actions.
+
+---
 
 ## 📜 12. AWS CloudTrail – Activity Logging
 
@@ -287,15 +340,24 @@ SNS can deliver notifications when connected to supported CloudWatch alarm actio
 
 Configured CloudTrail to record AWS account activity.
 
-**Configuration:**
+### CloudTrail Configuration
 
-- Trail: `CloudScaleR-Trail`
-- Management events: Read and Write.
-- Logging enabled.
-- Event History reviewed.
+| Configuration     | Value             |
+| ----------------- | ----------------- |
+| Trail Name        | CloudScaleR-Trail |
+| Management Events | Read and Write    |
+| Logging           | Enabled           |
+
+### Implemented Tasks
+
+- Created a CloudTrail trail.
+- Enabled management event logging.
+- Reviewed Event History.
 - Verified recorded management activity.
 
 CloudTrail provides visibility into API activity and supports auditing and troubleshooting.
+
+---
 
 ## 🗄️ 13. Cloud Storage Overview
 
@@ -308,9 +370,11 @@ CloudScaleR demonstrates two AWS storage services:
 - **Amazon S3:** Object storage for files and data.
 - **Amazon EBS:** Block storage attached to EC2 instances.
 
+---
+
 ## 🧪 14. Project Validation
 
-The following tasks were implemented and tested during the PoC:
+The following tasks were implemented and tested during the PoC.
 
 | Test                           | Result               |
 | ------------------------------ | -------------------- |
@@ -329,9 +393,11 @@ The following tasks were implemented and tested during the PoC:
 | SNS email subscription         | Confirmed            |
 | CloudTrail logging             | Enabled and reviewed |
 
+---
+
 ## 🚀 15. Future Improvements
 
-The following services are planned for future development and are not part of the currently completed PoC:
+The following services are planned for future development and are not part of the currently completed PoC.
 
 - Application Load Balancer (ALB).
 - EC2 Auto Scaling Group.
@@ -342,6 +408,8 @@ The following services are planned for future development and are not part of th
 - Infrastructure as Code using Terraform.
 - CI/CD pipeline.
 - Advanced security and cost optimization.
+
+---
 
 ## 📚 16. Skills & Learning Outcomes
 
@@ -360,26 +428,28 @@ Through this project, practical experience was gained in:
 - CloudTrail Auditing.
 - Cloud Infrastructure Troubleshooting.
 
+---
+
 ## ⚠️ 17. Project Disclaimer
 
 CloudScaleR is an educational Infrastructure Proof of Concept developed for practical learning and demonstration.
 
 It is not a production-ready cloud platform. Security, availability, scalability, backup, monitoring, and cost controls require further implementation and validation before production use.
 
+---
+
 ## 👨‍💻 Author
 
-**Rohit Kushwah**
-
-- GitHub: [@GhostMaskR](https://github.com/GhostMaskR)
-- Repository: [CloudScaleR-AWS-PoC](https://github.com/GhostMaskR/CloudScaleR-AWS-PoC)
-
 \<p align="center">
-&#x20; \<strong>CloudScaleR\</strong>\<br/>
-&#x20; Secure Infrastructure. Scalable Cloud. Reliable Operations.
+&#x20; \<strong>Rohit Kushwah\</strong>
 \</p>
+
+\<p align="center">   \<a href="[https://github.com/GhostMaskR](https://github.com/GhostMaskR)">     \<img src="[https://img.shields.io/badge/GitHub-GhostMaskR-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-GhostMaskR-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>   \</a> \</p>
+
+\<p align="center">   \<a href="[https://github.com/GhostMaskR/CloudScaleR-AWS-PoC](https://github.com/GhostMaskR/CloudScaleR-AWS-PoC)">     View CloudScaleR Repository   \</a> \</p>
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this project useful, consider giving it a star!
-\</p>
+\<p align="center">   \<strong>CloudScaleR\</strong>\<br/>   Secure Infrastructure. Scalable Cloud. Reliable Operations. \</p>
+
+\<p align="center">   ⭐ If you find this project useful, consider giving it a star! \</p>
